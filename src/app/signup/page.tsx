@@ -244,6 +244,18 @@ function SignupContent() {
               Please check your inbox and click the link to activate your account.
             </p>
 
+            <div className="rounded-lg border border-[var(--primary)]/30 bg-[var(--primary)]/5 p-3 text-left">
+              <p className="text-xs font-medium text-[var(--text-main)]">
+                Tip: First-time emails may land in your Spam folder.
+              </p>
+              <p className="mt-1 text-xs text-[var(--text-muted)]">
+                Check Spam/Junk for a message from{" "}
+                <span className="font-medium">contact@fptradess.com</span> and
+                mark it as &quot;Not spam&quot; to receive future emails in your
+                inbox.
+              </p>
+            </div>
+
             <button
               onClick={() => router.push("/login")}
               className="
